@@ -2,6 +2,19 @@
  "format": 1,
  "releases": [
   {
+   "tag": "R43.54",
+   "date": "2026-12-09 · [오류 수정] 처음 설치 때 백신이 기본판 조각을 막던 것 + 설치기 설명 정리",
+   "title": "[오류 수정] 통합패치 R43.54 — 처음 설치 때 백신이 기본판 조각을 막던 것 + 설치기 설명 정리",
+   "notes": "[오류 수정] 처음 설치 — 백신이 기본판 조각을 막거나 지우던 것\n· 깃허브에서 받아 처음_설치.cmd 를 실행하면 \"파일에 바이러스 … 작업이 완료되지 않았습니다\" 뒤에 \"파일이 없습니다: …base…1of8.zip\" 이 나오던 것.\n· 기본판 조각 안에 들어 있던 예전 판 파일(나중에 고친 파일의 옛 판)을 윈도 백신이 바이러스로 잘못 알고 막은 뒤 지운 것입니다.\n· 이제 처음 설치는 옛 파일을 뺀 조각만 씁니다. 받는 크기는 그대로입니다.\n· 그래도 백신이 막으면 실패 창 맨 위에 \"★★ 백신이 통합패치 파일을 막았습니다 ★★\" 와 푸는 법(보호 기록에서 허용 → 받은 폴더를 제외에 추가 → 다시 실행)이 나옵니다.\n\n[정리] 설치기 오른쪽 설명\n· \"이 판에서 바뀐 것\" 아래에 예전 판들의 [바뀜] 글이 쌓여 보이던 것을 정리했습니다. 이제 그 판에서 바뀐 번호만 나옵니다.\n\n· 게임에 들어가는 파일은 바뀌지 않았습니다. 이미 설치해서 쓰는 분은 업데이트하지 않아도 됩니다.",
+   "kind": "fix",
+   "items": [],
+   "who": "깃허브에서 처음 설치하다가 백신 오류가 난 분(이미 쓰는 분은 안 받아도 됩니다)",
+   "stamp": "6ad06f53",
+   "file": "updates/R43.54/SAN14CE_IntegratedPatch_R43.54_6ad06f53.zip",
+   "sha256": "bd969cfef9015ca49fee4032d21e8c40c3b4c475aaeab775c9e75680192a3a32",
+   "size": 1778321
+  },
+  {
    "tag": "R43.53",
    "date": "2026-12-09 · [오류 수정] 6번 진행 배속 2배속이 불러오기 때 풀리던 것 고침",
    "title": "[오류 수정] 통합패치 R43.53 — 6번 진행 배속 2배속이 불러오기 때 풀리던 것 고침",
@@ -383,42 +396,89 @@
  ],
  "base": [
   {
-   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107_1of8.zip",
-   "sha256": "ae457323ce0dbaeb9fa42b5ac6260ac7d37fe2ea8ca51067774364a62de41506",
-   "size": 52871048
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_1of9.zip",
+   "sha256": "a95fb0aef7cfee0c04f9d1a63f5c9ffa4d398c1c96ebe63ebf45d0a560ef55dd",
+   "size": 51847610
   },
   {
-   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107_2of8.zip",
-   "sha256": "c566d848aeaad15a53a639191a720c1fb72b25b949ca196980148b68b9b34518",
-   "size": 52863682
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_2of9.zip",
+   "sha256": "de2671cb89622317cb11b44368b475cb7cd0174ea5cf131c6195009b9f441e46",
+   "size": 52672425
   },
   {
-   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107_3of8.zip",
-   "sha256": "ef60b5da09fad3c5f9f70d58fae98fa66d17206c1e43619f68deb1396e42fdc9",
-   "size": 52863351
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_3of9.zip",
+   "sha256": "056e69bb96d8276fd7c3748d09e2288ee08ba54f9b3f140c2dcc3e74f0120722",
+   "size": 52599504
   },
   {
-   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107_4of8.zip",
-   "sha256": "6e39a57f980b75f8e3b5a1d7c88ef965afba2ae5354e4243da152acc5a38bc6c",
-   "size": 52863369
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_4of9.zip",
+   "sha256": "144529f37598e63dc778889675320b0e89ec82217d7986519a3b3956addebe04",
+   "size": 52674466
   },
   {
-   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107_5of8.zip",
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_5of9.zip",
    "sha256": "7ef0e21d6a5441b6c04053517941bb75adace80c611b620f151ec45551401734",
    "size": 54614858
   },
   {
-   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107_6of8.zip",
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_6of9.zip",
    "sha256": "6453819fcd8386a8f6f81028de9d7e9a8de5408e6367a4a68e6236af2cd5031f",
    "size": 68368767
   },
   {
-   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107_7of8.zip",
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_7of9.zip",
    "sha256": "02f6beaabb51c9cab843fb96473dec3c06a4e9c223e4ea9bb00f2993f24eeac8",
    "size": 91049298
   },
   {
-   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107_8of8.zip",
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_8of9.zip",
+   "sha256": "858af350aefb6fd5434cb9c763b0c5fccc0ec6aff9eee3c44a84c30500c53061",
+   "size": 91437820
+  },
+  {
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_9of9.zip",
+   "sha256": "ca40adfb6efe2135d7751b96fc709250b90e36fde6a029a088fd38f00d04824b",
+   "size": 1667467
+  }
+ ],
+ "first": [
+  {
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_1of9.zip",
+   "sha256": "a95fb0aef7cfee0c04f9d1a63f5c9ffa4d398c1c96ebe63ebf45d0a560ef55dd",
+   "size": 51847610
+  },
+  {
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_2of9.zip",
+   "sha256": "de2671cb89622317cb11b44368b475cb7cd0174ea5cf131c6195009b9f441e46",
+   "size": 52672425
+  },
+  {
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_3of9.zip",
+   "sha256": "056e69bb96d8276fd7c3748d09e2288ee08ba54f9b3f140c2dcc3e74f0120722",
+   "size": 52599504
+  },
+  {
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_4of9.zip",
+   "sha256": "144529f37598e63dc778889675320b0e89ec82217d7986519a3b3956addebe04",
+   "size": 52674466
+  },
+  {
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_5of9.zip",
+   "sha256": "7ef0e21d6a5441b6c04053517941bb75adace80c611b620f151ec45551401734",
+   "size": 54614858
+  },
+  {
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_6of9.zip",
+   "sha256": "6453819fcd8386a8f6f81028de9d7e9a8de5408e6367a4a68e6236af2cd5031f",
+   "size": 68368767
+  },
+  {
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_7of9.zip",
+   "sha256": "02f6beaabb51c9cab843fb96473dec3c06a4e9c223e4ea9bb00f2993f24eeac8",
+   "size": 91049298
+  },
+  {
+   "file": "updates/base/SAN14CE_IntegratedPatch_base_R43-1107b_8of9.zip",
    "sha256": "858af350aefb6fd5434cb9c763b0c5fccc0ec6aff9eee3c44a84c30500c53061",
    "size": 91437820
   }
