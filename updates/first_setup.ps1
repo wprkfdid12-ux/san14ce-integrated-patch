@@ -118,7 +118,10 @@ try {
                '백신이 파일을 옮겼거나 막았을 수 있습니다. 백신에서 허용한 뒤 다시 실행하거나, 저장소 ZIP 을 다시 받아 주세요.')
     }
     Write-Host '완료. 설치기를 엽니다.'
-    Start-Process -FilePath (Join-Path $dest '설치.cmd') -WorkingDirectory $dest
+    # R43.62(P300): Start-Process 는 폴더 이름의 대괄호 [ ] 를 찾기 기호로 읽어 멈춤 → .NET 으로 연다
+    $psi = New-Object System.Diagnostics.ProcessStartInfo
+    $psi.FileName = (Join-Path $dest '설치.cmd'); $psi.WorkingDirectory = $dest; $psi.UseShellExecute = $true
+    [void][System.Diagnostics.Process]::Start($psi)
     exit 0
 } catch {
     $ex = $_.Exception
